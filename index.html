@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uzum Market — kichik variant</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="top">
+  <a href="#" class="logo" id="logo">uzum<b>market</b></a>
+  <form class="search" id="searchForm"><input id="q" type="search" placeholder="Mahsulotlarni qidirish..." aria-label="Qidirish"><button>Topish</button></form>
+  <button class="hbtn" id="favBtn">♡ <span>Sevimlilar</span> <i id="favN">0</i></button>
+  <button class="hbtn" id="cartBtn">🛒 <span>Savat</span> <i id="cartN">0</i></button>
+</header>
+
+<main>
+  <section class="banner">
+    <div><h1>Katta chegirmalar haftasi</h1><p>Elektronika, kiyim va uy uchun mahsulotlar — 50% gacha chegirma</p></div>
+    <svg viewBox="0 0 120 120" width="120" height="120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="#ffd400"/><text x="60" y="72" text-anchor="middle" font-size="40" font-weight="800" fill="#4b0fa8">-50%</text></svg>
+  </section>
+  <div class="bar">
+    <div class="chips" id="chips"></div>
+    <select id="sort" aria-label="Saralash">
+      <option value="pop">Ommabop</option><option value="asc">Arzonroq</option><option value="desc">Qimmatroq</option><option value="disc">Chegirma bo‘yicha</option>
+    </select>
+  </div>
+  <p class="count" id="count"></p>
+  <div class="grid" id="grid"></div>
+</main>
+
+<footer class="foot">Uzum Market — o‘quv/demo loyiha. Narxlar va mahsulotlar namunaviy.</footer>
+
+<aside class="drawer" id="drawer" aria-label="Savat">
+  <div class="dh"><h2>Savat</h2><button class="x" id="closeCart" aria-label="Yopish">×</button></div>
+  <div class="items" id="items"></div>
+  <div class="df"><div class="tot"><span>Jami:</span><b id="total">0 so‘m</b></div><button class="buy" id="checkout">Buyurtma berish</button></div>
+</aside>
+<div class="shade" id="shade"></div>
+<div class="modal" id="modal"><div class="box" id="box"></div></div>
+<div class="toast" id="toast"></div>
+<script src="./script.js"></script>
+</body>
+</html>
